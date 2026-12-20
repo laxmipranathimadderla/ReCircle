@@ -1,0 +1,13 @@
+
+class: DustReading
+
+table: dust_readings
+
+fields:
+  siteName: String
+  pm25: double
+  pm10: double
+  temperature: double
+  humidity: double
+  airQualityStatus: String
+  recordedAt: DateTime, default=now

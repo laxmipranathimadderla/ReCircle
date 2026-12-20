@@ -1,0 +1,14 @@
+class: Waste
+
+table: wastes
+
+fields:
+  siteName: String
+  wasteType: String
+  quantity: double
+  unit: String
+  description: String?
+  imageUrl: String?
+  status: String, default='pending'
+  uploadedBy: String?
+  createdAt: DateTime, default=now

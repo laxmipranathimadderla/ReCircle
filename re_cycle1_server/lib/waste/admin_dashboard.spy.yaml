@@ -1,0 +1,11 @@
+
+class: AdminDashboard
+
+table: admin_dashboard
+
+fields:
+  totalWasteReports: int, default=0
+  totalMarketplaceListings: int, default=0
+  totalRecyclers: int, default=0
+  totalDustReadings: int, default=0
+  lastUpdated: DateTime, default=now

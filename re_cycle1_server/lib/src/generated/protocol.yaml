@@ -1,0 +1,40 @@
+emailIdp:
+  - startOtpLogin:
+  - verifyOtpLoginCode:
+  - finishOtpLogin:
+  - finishOtpRegistration:
+  - login:
+  - startRegistration:
+  - verifyRegistrationCode:
+  - finishRegistration:
+  - startPasswordReset:
+  - verifyPasswordResetCode:
+  - finishPasswordReset:
+  - hasAccount:
+jwtRefresh:
+  - refreshAccessToken:
+greeting:
+  - hello:
+adminDashboard:
+  - getDashboardStats:
+dustReading:
+  - addReading:
+  - getAllReadings:
+  - getReadingsBySite:
+  - deleteReading:
+marketplace:
+  - createListing:
+  - getAvailableListings:
+  - requestWaste:
+recycler:
+  - registerRecycler:
+  - getAllRecyclers:
+  - getVerifiedRecyclers:
+  - verifyRecycler:
+  - deleteRecycler:
+waste:
+  - test:
+  - createWaste:
+  - getAllWastes:
+  - updateWasteStatus:
+  - deleteWaste:

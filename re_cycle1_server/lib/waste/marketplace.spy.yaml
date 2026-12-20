@@ -1,0 +1,13 @@
+
+class: Marketplace
+
+table: marketplace
+
+fields:
+  wasteId: int
+  sellerId: String
+  buyerId: String?
+  price: double
+  description: String?
+  status: String, default='available'
+  createdAt: DateTime, default=now

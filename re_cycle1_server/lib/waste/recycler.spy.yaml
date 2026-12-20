@@ -1,0 +1,14 @@
+
+class: Recycler
+
+table: recyclers
+
+fields:
+  organizationName: String
+  contactPerson: String
+  email: String
+  phone: String
+  address: String
+  organizationType: String
+  isVerified: bool, default=false
+  createdAt: DateTime, default=now
